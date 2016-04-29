@@ -16,3 +16,12 @@ Since:
 Author:
 Juergen Hoeller
 ```
+
+e.g.
+```
+	@ModelAttribute("enterprises")
+	public Collection<CommonCode> populateEnterprises() {
+		Collection<CommonCode> enterprises = yfsService.findCommonCodeByCodeType("enterprise");
+		return enterprises;
+	}
+```
